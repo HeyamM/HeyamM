@@ -1,16 +1,150 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**HeyamM/HeyamM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Heyam Maraha, AFHEA
 
-Here are some ideas to get you started:
+### PhD Researcher in Computer Science
+### Artificial Intelligence & 3D Computer Vision
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+University of Hull, United Kingdom
+
+[Google Scholar](https://scholar.google.com/citations?user=Lc9YBrkAAAAJ&hl=en) •
+[LinkedIn](https://www.linkedin.com/in/heyam-maraha-afhea-839b57190/) •
+[ORCID](https://orcid.org/0000-0003-4502-0614) •
+[ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-3)
+
+</div>
+
+---
+
+## About Me
+
+I am a PhD researcher in Computer Science at the University of Hull, United Kingdom, specialising in artificial intelligence, computer vision and 3D reconstruction.
+
+My research investigates how deep learning and neural implicit representations can reconstruct three-dimensional geometry from sparse and incomplete point clouds.
+
+I am an Associate Fellow of Advance HE (AFHEA), with extensive experience in higher education, computer science teaching, undergraduate research supervision and academic development.
+
+I am interested in research collaborations and opportunities across academia and industry.
+
+---
+
+## Research Interests
+
+- Artificial Intelligence and Machine Learning
+- Computer Vision and 3D Vision
+- Deep Learning
+- Sparse and Partial 3D Reconstruction
+- Neural Implicit Representations
+- Point Cloud Processing
+- Geometric Deep Learning
+- Medical Image Analysis
+- Digital Image Processing
+- Pattern Recognition
+
+---
+
+## Research Focus
+
+### 3D Reconstruction
+Investigating learning-based approaches to recover three-dimensional geometry from limited and incomplete observations.
+
+### Neural Implicit Representations
+Exploring continuous representations of 3D geometry using neural networks and signed distance functions.
+
+### Geometric Evaluation
+Investigating the reliability of geometric evaluation methods for assessing reconstructed 3D shapes.
+
+### AI in Medical Imaging
+Exploring applications of artificial intelligence and computer vision in medical image analysis and 3D modelling.
+
+---
+
+## Technical Expertise
+
+| Category | Technologies |
+|----------|--------------|
+| Programming | Python, C, C++, C#, MATLAB, SQL |
+| Deep Learning | PyTorch, TensorFlow, Keras |
+| Machine Learning | Scikit-learn |
+| Computer Vision | OpenCV, Open3D |
+| Scientific Computing | NumPy, SciPy, Matplotlib |
+| High-Performance Computing | GPU Computing, Slurm, Apptainer |
+| Databases | Oracle, SQL Server, Microsoft Access |
+| Development | Git, GitHub, VS Code, PyCharm, Jupyter |
+| Research Tools | LaTeX, Overleaf, Google Colab |
+| Operating Systems | Linux, Windows |
+
+---
+
+## Academic Experience
+
+### University of Hull, United Kingdom
+**PhD Researcher in Computer Science**
+
+- Artificial intelligence and computer vision research
+- Deep learning for 3D reconstruction
+- Experimental evaluation and scientific computing
+- High-performance computing
+- Academic research and scientific writing
+
+### University of Kirkuk, Iraq
+**Lecturer in Computer Science**
+
+- Undergraduate teaching and curriculum development
+- Final-year research project supervision
+- Programming and database systems
+- Artificial intelligence and image processing
+- Academic committees and examination responsibilities
+
+---
+
+## Research Publications
+
+My published research covers artificial intelligence, 3D modelling, image processing and computer science.
+
+### Selected Publication
+
+**A Brief Review of Recent Advances in AI-Based 3D Modeling and Reconstruction in Medical, Education, Surveillance, and Entertainment**
+
+29th International Conference on Automation and Computing (ICAC), 2024.
+
+[View publication on IEEE Xplore](https://ieeexplore.ieee.org/document/10718770)
+
+### Publication Profiles
+
+- [Google Scholar](https://scholar.google.com/citations?user=Lc9YBrkAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0000-0003-4502-0614)
+- [ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-3)
+
+---
+
+## Professional Recognition
+
+- Associate Fellow of Advance HE (AFHEA), 2025
+- Academic teaching and undergraduate research supervision
+- International conference presentation and academic service
+
+---
+
+## Research and Collaboration
+
+I welcome opportunities for collaboration in:
+
+- Artificial Intelligence and Machine Learning
+- Computer Vision and 3D Reconstruction
+- Neural Representations and Geometric Learning
+- Medical Imaging and Intelligent Systems
+- Interdisciplinary Academic Research
+
+---
+
+<div align="center">
+
+### Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/heyam-maraha-afhea-839b57190/) |
+[Google Scholar](https://scholar.google.com/citations?user=Lc9YBrkAAAAJ&hl=en) |
+[ORCID](https://orcid.org/0000-0003-4502-0614) |
+[ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-3)
+
+</div>

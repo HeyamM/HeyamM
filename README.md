@@ -5,7 +5,7 @@
 <br><br>
 
 [Google Scholar](https://scholar.google.com/citations?user=Lc9YBrkAAAAJ&hl=en) •
-[LinkedIn](https://www.linkedin.com/in/heyam-maraha-afhea-839b57190/) •
+[LinkedIn][(https://www.linkedin.com/in/heyam-maraha-839b57190/)]•
 [ORCID](https://orcid.org/0000-0003-4502-0614) •
 [ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-3)
 
@@ -153,7 +153,7 @@ I welcome opportunities for collaboration in:
 
 ### Connect with Me
 
-[LinkedIn](https://www.linkedin.com/in/heyam-maraha-afhea-839b57190/) |
+[LinkedIn](https://www.linkedin.com/in/heyam-maraha-839b57190/) |
 [Google Scholar](https://scholar.google.com/citations?user=Lc9YBrkAAAAJ&hl=en) |
 [ORCID](https://orcid.org/0000-0003-4502-0614) |
 [ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-3)

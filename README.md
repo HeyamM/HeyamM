@@ -1,20 +1,31 @@
 <div align="center">
 
-# Heyam Maraha, AFHEA
+<img src="./heyam-banner.png" alt="Heyam Maraha, AFHEA – Artificial Intelligence and 3D Computer Vision" width="100%">
 
-### PhD Researcher in Computer Science
-### Artificial Intelligence & 3D Computer Vision
-
-University of Hull, United Kingdom
+<br><br>
 
 [Google Scholar](https://scholar.google.com/citations?user=Lc9YBrkAAAAJ&hl=en) •
 [LinkedIn](https://www.linkedin.com/in/heyam-maraha-afhea-839b57190/) •
 [ORCID](https://orcid.org/0000-0003-4502-0614) •
 [ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-3)
 
+<br>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Open3D](https://img.shields.io/badge/Open3D-008C95?style=flat-square)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+
 </div>
 
 ---
+
+
+
 
 ## About Me
 

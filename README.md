@@ -7,7 +7,7 @@
 [Google Scholar](https://scholar.google.com/citations?user=Lc9YBrkAAAAJ&hl=en) •
 [LinkedIn](https://www.linkedin.com/in/heyam-maraha/) •
 [ORCID](https://orcid.org/0000-0003-4502-0614) •
-[ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-3)
+[ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-4)
 
 <br>
 
@@ -125,7 +125,7 @@ My published research covers artificial intelligence, 3D modelling, image proces
 
 - [Google Scholar](https://scholar.google.com/citations?user=Lc9YBrkAAAAJ&hl=en)
 - [ORCID](https://orcid.org/0000-0003-4502-0614)
-- [ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-3)
+- [ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-4)
 
 ---
 
@@ -156,6 +156,6 @@ I welcome opportunities for collaboration in:
 [LinkedIn](https://www.linkedin.com/in/heyam-maraha/) |
 [Google Scholar](https://scholar.google.com/citations?user=Lc9YBrkAAAAJ&hl=en) |
 [ORCID](https://orcid.org/0000-0003-4502-0614) |
-[ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-3)
+[ResearchGate](https://www.researchgate.net/profile/Heyam-Maraha-4)
 
 </div>

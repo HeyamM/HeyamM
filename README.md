@@ -38,7 +38,42 @@ I am an Associate Fellow of Advance HE (AFHEA), with extensive experience in hig
 I am interested in research collaborations and opportunities across academia and industry.
 
 ---
+## Featured Projects
 
+### [3D Point Cloud Processing Toolkit](https://github.com/HeyamM/3D-Point-Cloud-Processing-Toolkit)
+
+A Python toolkit for processing, analysing and visualising
+3D point clouds using reproducible synthetic examples.
+
+- Statistical outlier removal
+- Voxel-based downsampling
+- Surface normal estimation
+- Point cloud visualisation and PLY export
+- Five automated unit tests
+
+**Technologies:** Python · Open3D · NumPy · Matplotlib
+
+[Explore project →](https://github.com/HeyamM/3D-Point-Cloud-Processing-Toolkit)
+
+---
+
+### [3D Reconstruction Evaluation Toolkit](https://github.com/HeyamM/3D-Reconstruction-Evaluation-Toolkit)
+
+A Python toolkit for quantitatively evaluating 3D
+reconstructions and visualising geometric discrepancies
+between reference and predicted point clouds.
+
+- Chamfer and Hausdorff distances
+- Precision, recall and F-score
+- Normal consistency
+- Bidirectional geometric error maps
+- Automated evaluation reports and 12 unit tests
+
+**Technologies:** Python · NumPy · SciPy · Open3D · Matplotlib
+
+[Explore project →](https://github.com/HeyamM/3D-Reconstruction-Evaluation-Toolkit)
+
+---
 ## Research Interests
 
 - Artificial Intelligence and Machine Learning
